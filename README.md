@@ -114,15 +114,6 @@ Every interface should tell a story.
 
 ---
 
-# ◉ GitHub Analytics
-
-<p align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=amanyatan&show_icons=true&theme=transparent&hide_border=true&title_color=ffbe0b&icon_color=fb5607&text_color=ffffff"/>
-
-<img width="49%" src="https://streak-stats.demolab.com?user=amanyatan&theme=transparent&hide_border=true&ring=ffbe0b&fire=fb5607&currStreakLabel=ffffff"/>
-
-</p>
 
 ---
 
@@ -134,13 +125,6 @@ Every interface should tell a story.
 
 ---
 
-# ◉ Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
-
-</p>
 
 ---
 
