@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:fb5607,100:ffbe0b&height=220&section=header&text=AMAN%20YATAN&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Designer%20%E2%80%A2%20Full%20Stack%20Developer%20%E2%80%A2%20AI%20Engineer&descAlignY=57&animation=fadeIn" alt="Aman Yatan - Designer, Full Stack Developer, AI Engineer"/>
+<img width="100%" src="./banner.svg" alt="Aman Yatan - Designer, Full Stack Developer, AI Engineer. Animated pixel art city at night"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1000&color=FFBE0B&center=true&vCenter=true&width=700&lines=Building+Experiences%2C+Not+Just+Applications.;Designing+Interfaces+People+Remember.;Engineering+AI+That+Actually+Solves+Problems.;Designing+Systems+That+Scale.;Cache+it.+Queue+it.+Ship+it." alt="Typing introduction"/>
 
